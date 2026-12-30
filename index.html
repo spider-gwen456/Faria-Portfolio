@@ -1,12 +1,11 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <title>Faria | Cybersecurity and AI Projects</title>
-<meta name="description" content="Dark, project-first portfolio of Faria, a BS Artificial Intelligence student focused on cybersecurity and Generative AI. Three projects with screenshots and stacks, tools, education and contact.">
+<meta name="description" content="Portfolio of Faria, a BS Artificial Intelligence student exploring cybersecurity and Generative AI. Featuring ARACHNE, CyberPulse, CaseBoard, CyberNex, ResumeCraft and Virtual Hand Drawing.">
 <meta property="og:title" content="Faria | Cybersecurity and AI Projects">
-<meta property="og:description" content="Portfolio of Faria: cybersecurity and Generative AI projects, CyberNex, CyberPulse and ARACHNE.">
+<meta property="og:description" content="Explore Faria's cybersecurity and Generative AI projects: ARACHNE, CyberPulse, CaseBoard, CyberNex, ResumeCraft and Virtual Hand Drawing.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 
 <style>
@@ -78,6 +77,13 @@ section.page{padding:90px 0 60px}
 .stack li{border:1px solid var(--line);background:var(--paper);border-radius:6px;padding:2px 10px;font-size:.82rem}
 .lbl{font-size:.8rem;color:var(--muted);margin-bottom:6px;display:block}
 .proj .btns{justify-content:flex-start}
+
+/* Center the final project because it has no screenshot */
+.proj.centered{display:block;max-width:760px;margin:0 auto;text-align:center}
+.proj.centered .info{max-width:680px;margin:0 auto}
+.proj.centered .stack{justify-content:center}
+.proj.centered .btns{justify-content:center}
+
 .acc{position:relative;border-top:1px solid var(--line)}
 .acc:last-child{border-bottom:1px solid var(--line)}
 .acc::before{content:"";position:absolute;top:-1px;left:0;height:1px;width:100%;background:linear-gradient(90deg,var(--burgbtn),var(--teal));transform:scaleX(0);transform-origin:left;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
@@ -163,7 +169,7 @@ footer{padding:26px 0 40px;color:var(--muted);font-size:.85rem;text-align:center
 .gl-edu span{color:var(--muted);font-size:.85rem}
 @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
 @keyframes rise{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:none}}
-@media (max-width:800px){.proj,.proj:nth-of-type(even){grid-template-columns:1fr;gap:20px}.proj:nth-of-type(even) .shot{order:0}}
+@media (max-width:800px){.proj,.proj:nth-of-type(even){grid-template-columns:1fr;gap:20px}.proj:nth-of-type(even) .shot{order:0}.proj.centered{display:block}}
 @media (max-width:640px){.acc-h{padding:26px 2px;gap:14px}.grp{grid-template-columns:1fr}.fact{gap:14px}.contact{padding:48px 18px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.ch,.hr{animation:none;opacity:1;filter:none}.sc i,.dot.on,.hello::after{animation:none}.acc.open .it,.acc.open .edline{animation:none}.acc-p,.acc::before,.pl::before,.pl::after,.ttl{transition:none}.gl-card,.gl-wrap{animation:none}}
 </style>
@@ -204,50 +210,143 @@ footer{padding:26px 0 40px;color:var(--muted);font-size:.85rem;text-align:center
 
 <section id="projects">
 <h2 class="sec">Projects</h2>
-<p class="sub">Cybersecurity and Generative AI projects. Stack and status for each.</p>
+<p class="sub">A collection of projects from my cybersecurity and Generative AI learning journey, including course work, experiments and applications I've built along the way.</p>
 
+<!-- ARACHNE -->
 <article class="proj">
-<div class="shot"><div class="bar"><i></i><i></i><i></i><u>cybernex-dun.vercel.app</u></div>
-<img src="images/cybernex.png" alt="CyberNex homepage with the headline Secure your digital world" loading="lazy"></div>
+<div class="shot"><div class="bar"><i></i><i></i><i></i><u>ARACHNE</u></div>
+<img src="images/arachne.png" alt="ARACHNE AI penetration testing assistant dashboard" loading="lazy"></div>
 <div class="info">
-<h3>CyberNex</h3><span class="st live">Live</span>
-<p>Cybersecurity awareness platform with a built-in AI chatbot that answers security questions.</p>
-<ul class="f"><li>Awareness content</li><li>AI chatbot</li><li>Deployed on Vercel</li></ul>
+<h3>ARACHNE</h3><span class="st wip">In Development</span>
+<p>My first project in the Cybersecurity Fundamentals course. ARACHNE is an AI-powered penetration testing assistant designed to support authorised security assessments. It keeps track of engagement context and helps organise assessment workflows, from planning through to documenting findings. This is where my hands-on cybersecurity project work began, and I'm still developing it.</p>
+<ul class="f">
+<li>Context-aware assistance for security engagements</li>
+<li>Planning and workflow support for authorised assessments</li>
+<li>Tools to organise and document security findings</li>
+</ul>
 <span class="lbl">Stack</span>
-<ul class="stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>AI chatbot</li><li>Vercel</li></ul>
+<ul class="stack"><li>React</li><li>Python</li><li>FastAPI</li><li>Gemini AI</li></ul>
 <div class="btns">
-<a class="btn p" href="https://cybernex-dun.vercel.app/" target="_blank" rel="noreferrer">Open live site</a>
-<a class="btn" href="https://github.com/spider-gwen456/CYBERNEX" target="_blank" rel="noreferrer">Source code</a>
+<a class="btn" href="https://github.com/spider-gwen456/ARACHNE" target="_blank" rel="noopener noreferrer">Source code</a>
 </div>
 </div></article>
 
+<!-- CyberPulse -->
 <article class="proj">
 <div class="shot"><div class="bar"><i></i><i></i><i></i><u>CyberPulse</u></div>
 <img src="images/cyberpulse.png" alt="CyberPulse learner dashboard showing learning progress and modules" loading="lazy"></div>
 <div class="info">
-<h3>CyberPulse</h3><span class="st wip">In development</span>
-<p>A security awareness platform built as a bootcamp project for my course. It includes learning modules, quizzes and completion certificates.</p>
-<ul class="f"><li>Course bootcamp project</li><li>Awareness modules and quizzes</li><li>Completion certificates</li></ul>
+<h3>CyberPulse</h3><span class="st wip">In Development</span>
+<p>CyberPulse is my bootcamp project for the Cybersecurity Fundamentals course. It's a cybersecurity awareness and learning platform built around the idea of making security concepts easier to explore. The platform brings learning modules, quizzes and progress tracking together in one place. I'm continuing to work on it and improve the experience.</p>
+<ul class="f">
+<li>Structured cybersecurity learning modules</li>
+<li>Interactive quizzes to reinforce key concepts</li>
+<li>Learning progress and completion certificates</li>
+</ul>
 <span class="lbl">Stack</span>
-<ul class="stack"><li>Web development</li><li>Quizzes</li><li>Certificates</li></ul>
+<ul class="stack"><li>Python</li><li>FastAPI</li><li>SQLite</li><li>React</li><li>Vite</li></ul>
 <div class="btns">
-<a class="btn" href="https://github.com/spider-gwen456/CyberPulse" target="_blank" rel="noreferrer">Source code</a>
+<a class="btn" href="https://github.com/spider-gwen456/CyberPulse" target="_blank" rel="noopener noreferrer">Source code</a>
 </div>
 </div></article>
 
+<!-- CaseBoard -->
 <article class="proj">
-<div class="shot"><div class="bar"><i></i><i></i><i></i><u>ARACHNE</u></div>
-<img src="images/arachne.png" alt="ARACHNE pentesting dashboard with assessment pipeline and status cards" loading="lazy"></div>
+<div class="shot"><div class="bar"><i></i><i></i><i></i><u>CaseBoard</u></div>
+<img src="images/caseboard.png" alt="CaseBoard mini cybersecurity lab investigation dashboard" loading="lazy"></div>
 <div class="info">
-<h3>ARACHNE</h3><span class="st wip">In development</span>
-<p>My first-ever project: an AI pentesting assistant. It keeps the context of an engagement and suggests planning and next steps. Built for authorised testing.</p>
-<ul class="f"><li>My first-ever project</li><li>Context-aware guidance</li><li>Pentest planning and findings organisation</li></ul>
+<h3>CaseBoard</h3><span class="st wip">Completed</span>
+<p>CaseBoard is a mini cybersecurity lab I built for an internship submission. It takes the form of a digital forensics case-management portal, where Analysts and a Supervisor work with investigation records. The lab demonstrates Broken Access Control in a controlled environment, then walks through the fix and verifies that the correct access restrictions are in place.</p>
+<ul class="f">
+<li>Analyst and Supervisor roles with different permissions</li>
+<li>Controlled demonstration of an IDOR vulnerability</li>
+<li>Access-control remediation and verification</li>
+</ul>
 <span class="lbl">Stack</span>
-<ul class="stack"><li>React</li><li>Python</li><li>FastAPI</li><li>AI</li></ul>
+<ul class="stack"><li>Python</li><li>FastAPI</li><li>SQLAlchemy</li><li>SQLite</li><li>JWT</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
 <div class="btns">
-<a class="btn" href="https://github.com/spider-gwen456/ARACHNE" target="_blank" rel="noreferrer">Source code</a>
+<a class="btn" href="https://github.com/spider-gwen456/Mini-Cybersecurity-Lab" target="_blank" rel="noopener noreferrer">Source code</a>
 </div>
 </div></article>
+
+<!-- CyberNex -->
+<article class="proj">
+<div class="shot"><div class="bar"><i></i><i></i><i></i><u>cybernex-dun.vercel.app</u></div>
+<img src="images/cybernex.png" alt="CyberNex cybersecurity awareness platform homepage" loading="lazy"></div>
+<div class="info">
+<h3>CyberNex</h3><span class="st live">Live</span>
+<p>CyberNex was my first project in the Generative AI course. It's a cybersecurity awareness platform focused on making digital safety easier to understand. It brings practical security information and awareness content together to help visitors recognise common online risks and build safer digital habits. The project is live, and its source code is available on GitHub.</p>
+<ul class="f">
+<li>Generative AI course first project</li>
+<li>Cybersecurity awareness and educational content</li>
+<li>Information on common digital threats and safer practices</li>
+<li>Live deployment on Vercel</li>
+</ul>
+<span class="lbl">Stack</span>
+<ul class="stack"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Vercel</li></ul>
+<div class="btns">
+<a class="btn p" href="https://cybernex-dun.vercel.app/" target="_blank" rel="noopener noreferrer">Open live site</a>
+<a class="btn" href="https://github.com/spider-gwen456/CYBERNEX" target="_blank" rel="noopener noreferrer">Source code</a>
+</div>
+</div></article>
+
+<!-- ResumeCraft -->
+<article class="proj">
+<div class="shot"><div class="bar"><i></i><i></i><i></i><u>resumecraft-mocha.vercel.app</u></div>
+<img src="images/resumecraft.png" alt="ResumeCraft resume building application" loading="lazy"></div>
+<div class="info">
+<h3>ResumeCraft</h3><span class="st live">Live</span>
+<p>ResumeCraft is a mini project from my Generative AI course. It's a web-based resume builder designed to make putting together professional resume content a little more straightforward. I built it as a practical course project, and it's now deployed online with the source code available on GitHub.</p>
+<ul class="f">
+<li>Generative AI course mini project</li>
+<li>Web-based resume creation application</li>
+<li>Live deployment on Vercel</li>
+</ul>
+<span class="lbl">Stack</span>
+<ul class="stack"><li>Python</li><li>Flask</li><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Vercel</li></ul>
+<div class="btns">
+<a class="btn p" href="https://resumecraft-mocha.vercel.app/" target="_blank" rel="noopener noreferrer">Open live site</a>
+<a class="btn" href="https://github.com/spider-gwen456/ResumeBuilder" target="_blank" rel="noopener noreferrer">Source code</a>
+</div>
+</div></article>
+
+<!-- ROOM: 0 -->
+<article class="proj">
+<div class="shot"><div class="bar"><i></i><i></i><i></i><u>ROOM: 0</u></div>
+<img src="images/room0.png" alt="ROOM: 0 psychological horror game" loading="lazy"></div>
+<div class="info">
+<h3>ROOM: 0</h3><span class="st wip">Completed</span>
+<p>ROOM: 0 is my first-semester C++ course project. It's a psychological horror game built around a branching story, where the choices a player makes shape how the experience unfolds. The game includes puzzles, multiple paths and three different endings, making each decision part of the story.</p>
+<ul class="f">
+<li>Choice-driven branching storyline</li>
+<li>Puzzle-based progression and multiple paths</li>
+<li>Three different endings based on player decisions</li>
+</ul>
+<span class="lbl">Stack</span>
+<ul class="stack"><li>C++</li><li>Functions</li><li>Arrays</li><li>Strings</li><li>Conditionals</li><li>Switch Statements</li></ul>
+<div class="btns">
+<a class="btn" href="https://github.com/spider-gwen456/ROOM-0" target="_blank" rel="noopener noreferrer">Source code</a>
+</div>
+</div></article>
+
+<!-- Virtual Hand Drawing -->
+<article class="proj centered">
+<div class="info">
+<h3>Virtual Hand Drawing</h3><span class="st wip">Completed</span>
+<p>Virtual Hand Drawing is another mini project from my Generative AI course. It uses computer vision and real-time hand tracking to turn finger movements into drawing input on the screen. Instead of using a mouse or a physical drawing tool, users can interact with the canvas through hand gestures. A small project, but a fun way to explore computer vision in practice.</p>
+<ul class="f" style="display:inline-block;text-align:left">
+<li>Generative AI course mini project</li>
+<li>Real-time hand tracking and gesture recognition</li>
+<li>Virtual drawing through finger movement</li>
+</ul>
+<span class="lbl">Stack</span>
+<ul class="stack"><li>Python</li><li>OpenCV</li><li>MediaPipe</li><li>NumPy</li></ul>
+<div class="btns">
+<a class="btn" href="https://github.com/spider-gwen456/Virtual-Hand-Drawing" target="_blank" rel="noopener noreferrer">Source code</a>
+</div>
+</div>
+</article>
+
 </section>
 
 <section id="more">
@@ -281,7 +380,7 @@ footer{padding:26px 0 40px;color:var(--muted);font-size:.85rem;text-align:center
 <div class="contact">
 <canvas class="vx" aria-hidden="true"></canvas><div class="vc"><h2>Let’s talk</h2>
 <p>Hiring for a remote internship or junior role? Send me a message.</p>
-<div class="btns"><a class="btn p" href="mailto:fxxriaa456@gmail.com">fxxriaa456@gmail.com</a><a class="btn" href="https://github.com/spider-gwen456" target="_blank" rel="noreferrer">GitHub</a></div></div>
+<div class="btns"><a class="btn p" href="mailto:fxxriaa456@gmail.com">fxxriaa456@gmail.com</a><a class="btn" href="https://github.com/spider-gwen456" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
 </div>
 </section>
 
@@ -350,7 +449,7 @@ all.forEach(function(e){io.observe(e)});
 (function(){
 var c=document.querySelector('.vx');if(!c)return;var x=c.getContext('2d');if(!x)return;
 var rm=matchMedia('(prefers-reduced-motion: reduce)').matches,w=0,h=0,t=0,raf=null;
-var ps=Array.from({length:70},function(_,i){return{a:i/70*Math.PI*2,r:35+Math.random()*210,s:.0015+Math.random()*.002,z:.5+Math.random()*2}});
+var ps=Array.from({length:35},function(_,i){return{a:i/35*Math.PI*2,r:35+Math.random()*210,s:.0015+Math.random()*.002,z:.5+Math.random()*2}});
 function draw(){x.clearRect(0,0,w,h);var cx=w/2,cy=h/2;ps.forEach(function(p,i){var a=p.a+t*p.s,r=p.r*(.6+(i%10)*.055);var teal=i%4===0;x.beginPath();x.arc(cx+Math.cos(a)*r*1.6,cy+Math.sin(a)*r*.48,p.z,0,6.2832);x.fillStyle=teal?'rgba(25,183,207,.65)':'rgba(150,54,83,.7)';x.fill()})}
 function size(){var r=c.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,1.5);w=r.width;h=r.height;c.width=Math.round(w*d);c.height=Math.round(h*d);x.setTransform(d,0,0,d,0,0);draw()}
 function loop(){if(document.hidden){raf=null;return}t++;draw();raf=requestAnimationFrame(loop)}
